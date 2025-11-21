@@ -1,0 +1,120 @@
+.table-container {
+  width: 100%;
+}
+
+.table-paper {
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.admin-table {
+  min-width: 800px;
+}
+
+.admin-table .MuiTableHead-root {
+  background-color: #f5f5f5;
+}
+
+.admin-table .MuiTableCell-head {
+  font-weight: 600;
+  color: #333;
+  background-color: #f5f5f5;
+  border-bottom: 2px solid #e0e0e0;
+  user-select: none;
+  transition: all 0.2s ease;
+}
+
+.admin-table .MuiTableCell-head:active {
+  cursor: grabbing;
+}
+
+.admin-table .MuiTableCell-head:hover {
+  background-color: #e8e8e8;
+}
+
+.admin-table .MuiTableCell-body {
+  border-bottom: 1px solid #e0e0e0;
+  padding: 12px 16px;
+}
+
+.table-actions {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+/* Стили для перетаскивания */
+.dragging {
+  opacity: 0.6;
+  background-color: #e3f2fd !important;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.over {
+  background-color: #bbdefb !important;
+}
+
+/* Мобильная версия таблицы */
+.mobile-table .admin-table {
+  min-width: auto;
+}
+
+.mobile-table .table-container {
+  overflow-x: auto;
+}
+
+.mobile-table .admin-table .MuiTableCell-head:first-child,
+.mobile-table .admin-table .MuiTableCell-body:first-child {
+  position: sticky;
+  left: 0;
+  background-color: inherit;
+  z-index: 1;
+  box-shadow: 2px 0 4px rgba(0,0,0,0.1);
+}
+
+/* Темная тема */
+@media (prefers-color-scheme: dark) {
+  .admin-table .MuiTableHead-root {
+    background-color: #333;
+  }
+  
+  .admin-table .MuiTableCell-head {
+    background-color: #333;
+    color: #fff;
+  }
+  
+  .admin-table .MuiTableCell-head:hover {
+    background-color: #444;
+  }
+  
+  .admin-table .MuiTableCell-body {
+    border-bottom-color: #444;
+  }
+  
+  .mobile-table .admin-table .MuiTableCell-head:first-child,
+  .mobile-table .admin-table .MuiTableCell-body:first-child {
+    background-color: #1e1e1e;
+  }
+
+  .dragging {
+    background-color: #0d47a1 !important;
+  }
+
+  .over {
+    background-color: #1565c0 !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .admin-table .MuiTableCell-head,
+  .admin-table .MuiTableCell-body {
+    padding: 8px 12px;
+    font-size: 0.875rem;
+  }
+  
+  .table-actions {
+    flex-direction: column;
+    gap: 2px;
+  }
+}

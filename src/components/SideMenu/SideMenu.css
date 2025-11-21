@@ -1,0 +1,67 @@
+.side-menu .MuiDrawer-paper {
+  width: 320px;
+  box-sizing: border-box;
+}
+
+.side-menu-header {
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f5f5f5;
+}
+
+.side-menu-title {
+  font-weight: 600;
+  color: #333;
+}
+
+.close-button {
+  color: #666;
+}
+
+.side-menu-list {
+  padding: 0;
+}
+
+.menu-item-button {
+  padding: 12px 16px;
+  transition: background-color 0.3s ease;
+}
+
+.menu-item-button:hover {
+  background-color: rgba(25, 118, 210, 0.1);
+}
+
+.lab-icon {
+  color: #1976d2;
+}
+
+.menu-item-text {
+  color: #333;
+}
+
+@media (prefers-color-scheme: dark) {
+  .side-menu-header {
+    background-color: #333;
+  }
+  
+  .side-menu-title,
+  .menu-item-text {
+    color: #fff;
+  }
+  
+  .close-button {
+    color: #ccc;
+  }
+}
+
+@media (max-width: 480px) {
+  .side-menu .MuiDrawer-paper {
+    width: 280px;
+  }
+  
+  .side-menu-header {
+    padding: 12px;
+  }
+}

@@ -1,0 +1,136 @@
+.about-container {
+  padding: 20px 0;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.about-title {
+  font-weight: 700;
+  color: #333;
+}
+
+.about-paper {
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.profile-section {
+  margin-bottom: 30px;
+}
+
+.profile-desktop {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.profile-mobile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+}
+
+.profile-avatar {
+  flex-shrink: 0;
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.profile-name {
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.profile-position {
+  color: #666;
+  margin-bottom: 16px;
+}
+
+.profile-bio {
+  line-height: 1.6;
+  color: #555;
+}
+
+.info-grid {
+  margin-top: 20px;
+}
+
+.info-section {
+  margin-bottom: 24px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+  gap: 8px;
+}
+
+.section-icon {
+  color: #1976d2;
+}
+
+.section-title {
+  font-weight: 600;
+  color: #333;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-chip {
+  margin: 2px;
+}
+
+.education-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.education-item {
+  color: #555;
+  line-height: 1.5;
+}
+
+.experience-description {
+  margin-top: 16px;
+  color: #555;
+  line-height: 1.6;
+}
+
+@media (prefers-color-scheme: dark) {
+  .about-title,
+  .profile-name,
+  .section-title {
+    color: #fff;
+  }
+  
+  .profile-position,
+  .profile-bio,
+  .education-item,
+  .experience-description {
+    color: #ccc;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-container {
+    padding: 15px 0;
+  }
+  
+  .about-paper {
+    padding: 20px;
+  }
+}

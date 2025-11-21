@@ -1,0 +1,104 @@
+.header {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.menu-button {
+  margin-right: 16px;
+}
+
+.header-title {
+  font-weight: 600;
+}
+
+.desktop-nav {
+  display: flex;
+  gap: 8px;
+  margin-left: 40px;
+}
+
+.nav-button {
+  margin: 0 8px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.nav-button.active {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.nav-button.active::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 2px;
+  background-color: white;
+}
+
+.theme-switch {
+  display: flex;
+  align-items: center;
+  margin-right: 16px;
+}
+
+.theme-label {
+  margin-left: 8px;
+  font-size: 0.75rem;
+}
+
+.user-section {
+  display: flex;
+  align-items: center;
+}
+
+.user-button {
+  text-transform: none;
+  font-weight: 500;
+}
+
+.mobile-menu-button {
+  margin-left: 8px;
+}
+
+.mobile-menu {
+  margin-top: 8px;
+}
+
+.mobile-menu-item.active {
+  background-color: rgba(25, 118, 210, 0.1);
+  color: #1976d2;
+}
+
+.user-menu {
+  margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+  .header-title {
+    font-size: 1.1rem;
+  }
+  
+  .theme-label {
+    display: none;
+  }
+  
+  .desktop-nav {
+    margin-left: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-title {
+    font-size: 1rem;
+  }
+  
+  .menu-button {
+    margin-right: 8px;
+  }
+  
+  .desktop-nav {
+    display: none;
+  }
+}

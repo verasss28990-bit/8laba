@@ -1,0 +1,82 @@
+.footer {
+  z-index: 1000;
+}
+
+.bottom-navigation {
+  background-color: #f5f5f5;
+}
+
+.footer-action {
+  min-width: auto;
+  padding: 8px 12px;
+}
+
+.footer-action .MuiBottomNavigationAction-label {
+  font-size: 0.75rem;
+}
+
+.feedback-dialog .MuiDialog-paper,
+.support-dialog .MuiDialog-paper,
+.about-dialog .MuiDialog-paper {
+  min-width: 300px;
+}
+
+/* Стили для списка отзывов */
+.feedbacks-list {
+  background-color: #fafafa;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.feedback-item {
+  background-color: white;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.feedback-item:last-child {
+  margin-bottom: 0;
+}
+
+.snackbar {
+  bottom: 70px;
+}
+
+.alert {
+  width: 100%;
+}
+
+@media (prefers-color-scheme: dark) {
+  .bottom-navigation {
+    background-color: #333;
+  }
+  
+  .feedbacks-list {
+    background-color: #2d2d2d;
+  }
+  
+  .feedback-item {
+    background-color: #1e1e1e;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-action {
+    padding: 6px 8px;
+  }
+  
+  .footer-action .MuiBottomNavigationAction-label {
+    font-size: 0.7rem;
+  }
+  
+  .feedbacks-list {
+    max-height: 200px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-action {
+    padding: 4px 6px;
+  }
+}
